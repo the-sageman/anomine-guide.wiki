@@ -2,4 +2,4 @@
 
 [FAQ](FAQ)
 
-[Chat commands](Chat-commands)
+[Commands](Commands)
