@@ -1,2 +1,2 @@
 Index
-- [Chat commands](Chat commands)
+- [Chat commands](Chat-commands)
