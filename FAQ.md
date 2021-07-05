@@ -17,11 +17,7 @@ The server administrator is called sageman_.
 By doing `/chat showrealname`
 
 ## Can I use a nickname?
-Yes! This feature is available to everyone and we think that it's an unalienable right. 
-To assign a nickname to yourself, type `/chat name` in the chatbox, followed by your preferred nickname, like `/chat name sageman_`, `/chat name cutie:3`. Keep in mind that you can't have spaces in your name. **After that, you should also do `/chat showname` to toggle on showing your nickname.** You can also toggle off your nickname by typing `/chat showname` again.
-
-## How can I get rid of my nickname completely?
-By doing `/chat clear`
+Yes! This feature is available to everyone and we think that it's an unalienable right. Check out the [Commands](Commands) page for instructions.
 
 ## Is there a way to identify players by some kind of unique id?
 No, currently there's no official way to do that.
