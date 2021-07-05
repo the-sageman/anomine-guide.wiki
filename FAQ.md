@@ -13,9 +13,6 @@ No. Not even for you or for me, the administrator of the server. An anticheat is
 ## Who's the server's administrator?
 The server administrator is called sageman_.
 
-## How do I know what's my real username?
-By doing `/chat showrealname`
-
 ## Can I use a nickname?
 Yes! This feature is available to everyone and we think that it's an unalienable right. Check out the [Commands](Commands) page for instructions.
 
