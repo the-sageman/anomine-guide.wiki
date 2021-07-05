@@ -1,6 +1,6 @@
 # Chat commands
 
-## TL;DR, I want to set my nickname
+### TL;DR, I want to set my nickname
 1. `/chat name <new name>`, eg. `/chat name Notch`
 2. `/chat togglename` to show your nickname. 
 3. `/chat shownickname` to check out your new nickname
